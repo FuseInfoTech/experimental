@@ -23,7 +23,7 @@ Copy the SRI hash from the page-directives.sri-hash.sha384 file.
 ```
 <script
   src="/page-directives.min.js"
-  integrity="sha384-YQ3FeqLyUD9MrJhqIsvAVo8k82eMCV4RmcgAK8QFfOUq/pDFX0RRC1HVFHYIAbPO"
+  integrity="sha384-jZjKxdTtzofFxn35yW9UpegRbjK2uF5SiEPycGfw3M4ZGvPVpBReWSnX3y8yLQsE"
   crossorigin="anonymous">
 </script>
 ```
@@ -37,5 +37,5 @@ The library may be delivered directly from Github via the jsDelivr CDN.
 Instead of copying the script file to your web server, reference the latest version directly:
 
 ```
-https://cdn.jsdelivr.net/gh/FuseInfoTech/loupejs/page-directives@v0.1.0/page-directives.min.js
+https://cdn.jsdelivr.net/gh/FuseInfoTech/experimental@page-directives-v0.2.0/page-directives.min.js
 ```
